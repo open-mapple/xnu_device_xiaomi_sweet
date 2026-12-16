@@ -3,4 +3,4 @@ history for their commits): dipa-studio, damjankakak3, legendxdevil and 20104757
 github.com/dipa-studio/ios-sweet, MIT). Board facts here were read from their sources and from Xiaomi's published
 kernel and device trees (GPL; read, not copied).
 
-The kernel (xnu_kernel_qcom_common) is APSL 2.0; everything in this repository is MIT (LICENSE).
+The kernel (xnu_kernel_qcom-common) is APSL 2.0; everything in this repository is MIT (LICENSE).
